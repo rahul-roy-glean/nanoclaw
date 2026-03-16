@@ -6,8 +6,7 @@
 // gmail
 
 // slack
-import './slack.js'
-
+import './slack.js';
 
 // telegram
 
